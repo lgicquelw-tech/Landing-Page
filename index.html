@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le P’tit Studio — Créateurs de contenus premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          animation: {
+            scrolllogos: 'scrolllogos 48s linear infinite',
+          },
+          keyframes: {
+            scrolllogos: {
+              '0%': { transform: 'translateX(0)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-black text-white font-sans">
+  <div class="min-h-screen bg-black text-white selection:bg-white/80 selection:text-black">
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-black/40 border-b border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-3">
+          <img src="Logo%20Le%20Ptit%20Studio/Logo%20LPS.png" alt="Logo Le P’tit Studio" class="h-10 w-10 rounded-xl object-contain" />
+          <span class="font-semibold tracking-tight">Le P’tit Studio</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm text-white/70">
+          <a href="#realisations" class="hover:text-white">Réalisations</a>
+          <a href="#services" class="hover:text-white">Services</a>
+          <a href="#process" class="hover:text-white">Process</a>
+          <a href="#offres" class="hover:text-white">Offres</a>
+          <a href="#faq" class="hover:text-white">FAQ</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="#devis" class="rounded-2xl px-4 py-2 text-sm font-medium bg-white text-black hover:bg-white/90 transition">Commander une création</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 opacity-40 pointer-events-none" aria-hidden="true">
+        <div class="absolute -top-32 -left-32 pointer-events-none h-96 w-96 rounded-full bg-gradient-to-tr from-white/5 to-white/0 blur-3xl"></div>
+        <div class="absolute -bottom-32 -right-32 pointer-events-none h-[28rem] w-[28rem] rounded-full bg-gradient-to-tr from-white/10 to-white/0 blur-3xl"></div>
+      </div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-20 pb-16">
+        <div class="grid items-center gap-10 lg:grid-cols-2">
+          <div>
+            <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70 backdrop-blur">
+              <span class="h-1.5 w-1.5 rounded-full bg-white/60"></span>
+              Studio créatif pour professionnels et particuliers
+            </div>
+            <h1 class="mt-5 text-4xl sm:text-5xl font-semibold tracking-tight">
+              Des vidéos et visuels <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/60">qui performent</span>.
+            </h1>
+            <p class="mt-4 text-white/70 max-w-xl">
+              Le P’tit Studio conçoit des <strong class="text-white">vidéos, réels, photos, illustrations</strong> et du <strong class="text-white">storytelling</strong> qui valorisent votre marque et déclenchent l’action.
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-4">
+              <a href="#devis" class="rounded-2xl px-5 py-3 text-sm font-medium bg-white text-black hover:bg-white/90 transition">Commander une création</a>
+              <a href="#realisations" class="rounded-2xl px-5 py-3 text-sm font-medium border border-white/20 bg-white/0 hover:bg-white/5">Voir nos réalisations</a>
+            </div>
+            <div class="mt-6 text-xs text-white/50">
+              Devis express en 24h • Garantie satisfaction • Délais respectés
+            </div>
+          </div>
+          <div class="relative">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="group relative aspect-[4/3] rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl overflow-hidden">
+                <img src="Les%20Cases/Casereel.png" alt="Réel Instagram" class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-500 ease-out group-hover:scale-105 group-hover:opacity-100" />
+                <div class="absolute inset-0 bg-gradient-to-br from-black/45 via-black/15 to-transparent transition duration-500 group-hover:from-black/25"></div>
+                <div class="relative p-4">
+                  <span class="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-xs font-medium text-white shadow-lg shadow-black/30 backdrop-blur">
+                    Réel Instagram
+                  </span>
+                </div>
+              </div>
+              <div class="group relative aspect-[4/3] rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl overflow-hidden">
+                <img src="Les%20Cases/Casefilm.png" alt="Film court" class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-500 ease-out group-hover:scale-105 group-hover:opacity-100" />
+                <div class="absolute inset-0 bg-gradient-to-br from-black/30 via-black/10 to-transparent transition duration-500 group-hover:from-black/20"></div>
+                <div class="relative p-4">
+                  <span class="inline-flex items-center rounded-full bg-black/40 px-3 py-1 text-xs font-medium text-white backdrop-blur">
+                    Film court
+                  </span>
+                                  </div>
+              </div>
+              <div class="group relative aspect-[4/3] rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl overflow-hidden">
+                <img src="Les%20Cases/Caseillustration.png" alt="Illustration" class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-500 ease-out group-hover:scale-105 group-hover:opacity-100" />
+                <div class="absolute inset-0 bg-gradient-to-br from-black/30 via-black/10 to-transparent transition duration-500 group-hover:from-black/20"></div>
+                <div class="relative p-4">
+                  <span class="inline-flex items-center rounded-full bg-black/40 px-3 py-1 text-xs font-medium text-white backdrop-blur">
+                    Illustration
+                  </span>
+                                  </div>
+              </div>
+              <div class="group relative aspect-[4/3] rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl overflow-hidden">
+                <img src="Les%20Cases/Casephoto.png" alt="Shooting Photo" class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-500 ease-out group-hover:scale-105 group-hover:opacity-100" />
+                <div class="absolute inset-0 bg-gradient-to-br from-black/30 via-black/10 to-transparent transition duration-500 group-hover:from-black/20"></div>
+                <div class="relative p-4">
+                  <span class="inline-flex items-center rounded-full bg-black/40 px-3 py-1 text-xs font-medium text-white backdrop-blur">
+                    Shooting Photo
+                  </span>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-white/10 bg-white/5">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8">
+        <p class="text-center text-xs text-white/60">Ils nous font confiance</p>
+        <div class="mt-8 overflow-hidden">
+          <div class="flex min-w-full animate-scrolllogos">
+            <div class="flex items-center gap-24 min-w-max">
+              <img src="Logos Website/Logo1.png" alt="Scouts Unitaires de France" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo2.png" alt="AI Consultim" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo3.png" alt="Gendarmerie nationale" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo4.png" alt="Saint James" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo5.png" alt="Gendarmerie départementale - Groupement de la Gironde" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo6.png" alt="MIF Expo - Le Salon du Made in France" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo7.png" alt="Domani - Être chez soi, vivre ensemble" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo8.png" alt="D4X" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo9.png" alt="Roquefort Société" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo10.png" alt="Maroquinerie du Cotentin" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo11.png" alt="Forge de Laguiole" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo12.png" alt="Tournabois" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo13.png" alt="Soleil de Versailles" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 hover:opacity-100 transition duration-300" loading="lazy" />
+            </div>
+            <div class="flex items-center gap-24 min-w-max" aria-hidden="true">
+              <img src="Logos Website/Logo1.png" alt="Scouts Unitaires de France" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo2.png" alt="AI Consultim" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo3.png" alt="Gendarmerie nationale" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo4.png" alt="Saint James" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo5.png" alt="Gendarmerie départementale - Groupement de la Gironde" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo6.png" alt="MIF Expo - Le Salon du Made in France" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo7.png" alt="Domani - Être chez soi, vivre ensemble" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo8.png" alt="D4X" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo9.png" alt="Roquefort Société" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo10.png" alt="Maroquinerie du Cotentin" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo11.png" alt="Forge de Laguiole" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo12.png" alt="Tournabois" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+              <img src="Logos Website/Logo13.png" alt="Soleil de Versailles" class="h-16 sm:h-20 lg:h-24 w-auto flex-none object-contain opacity-80 transition duration-300" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="relative py-20">
+      <div class="absolute inset-0 -z-10 opacity-30" aria-hidden="true">
+        <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+      </div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Réalisations</h2>
+            <p class="mt-2 text-white/60">Un aperçu de notre savoir-faire. Plus d’exemples sur demande.</p>
+          </div>
+          <a href="#devis" class="hidden sm:inline-flex rounded-2xl px-4 py-2 text-sm font-medium border border-white/20 hover:bg-white/5">Commander une création</a>
+        </div>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur">
+            <div class="aspect-video bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.10),transparent_60%)]"></div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 text-[11px] text-white/60">
+                <span class="rounded-full border border-white/15 bg-white/5 px-2 py-0.5">Vidéo</span>
+                <span class="opacity-60">•</span>
+                <span class="opacity-60">reel1</span>
+              </div>
+              <h3 class="mt-2 text-sm font-medium">Réel produit – 30s</h3>
+            </div>
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center gap-3">
+                <button class="rounded-xl px-4 py-2 text-sm font-medium bg-white text-black shadow-lg shadow-black/30">Voir</button>
+                <a href="#devis" class="text-xs font-medium underline underline-offset-4">Commander ceci</a>
+              </div>
+            </div>
+          </article>
+          <article class="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur">
+            <div class="aspect-video bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.10),transparent_60%)]"></div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 text-[11px] text-white/60">
+                <span class="rounded-full border border-white/15 bg-white/5 px-2 py-0.5">Vidéo</span>
+                <span class="opacity-60">•</span>
+                <span class="opacity-60">event</span>
+              </div>
+              <h3 class="mt-2 text-sm font-medium">Aftermovie – Événement</h3>
+            </div>
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center gap-3">
+                <button class="rounded-xl px-4 py-2 text-sm font-medium bg-white text-black shadow-lg shadow-black/30">Voir</button>
+                <a href="#devis" class="text-xs font-medium underline underline-offset-4">Commander ceci</a>
+              </div>
+            </div>
+          </article>
+          <article class="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur">
+            <div class="aspect-video bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.10),transparent_60%)]"></div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 text-[11px] text-white/60">
+                <span class="rounded-full border border-white/15 bg-white/5 px-2 py-0.5">Photo</span>
+                <span class="opacity-60">•</span>
+                <span class="opacity-60">photo1</span>
+              </div>
+              <h3 class="mt-2 text-sm font-medium">Série portrait – Asso</h3>
+            </div>
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center gap-3">
+                <button class="rounded-xl px-4 py-2 text-sm font-medium bg-white text-black shadow-lg shadow-black/30">Voir</button>
+                <a href="#devis" class="text-xs font-medium underline underline-offset-4">Commander ceci</a>
+              </div>
+            </div>
+          </article>
+          <article class="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur">
+            <div class="aspect-video bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.10),transparent_60%)]"></div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 text-[11px] text-white/60">
+                <span class="rounded-full border border-white/15 bg-white/5 px-2 py-0.5">Illustration</span>
+                <span class="opacity-60">•</span>
+                <span class="opacity-60">illu1</span>
+              </div>
+              <h3 class="mt-2 text-sm font-medium">Illustrations – Identité</h3>
+            </div>
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center gap-3">
+                <button class="rounded-xl px-4 py-2 text-sm font-medium bg-white text-black shadow-lg shadow-black/30">Voir</button>
+                <a href="#devis" class="text-xs font-medium underline underline-offset-4">Commander ceci</a>
+              </div>
+            </div>
+          </article>
+          <article class="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur">
+            <div class="aspect-video bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.10),transparent_60%)]"></div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 text-[11px] text-white/60">
+                <span class="rounded-full border border-white/15 bg-white/5 px-2 py-0.5">Motion</span>
+                <span class="opacity-60">•</span>
+                <span class="opacity-60">motion</span>
+              </div>
+              <h3 class="mt-2 text-sm font-medium">Motion typographique</h3>
+            </div>
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center gap-3">
+                <button class="rounded-xl px-4 py-2 text-sm font-medium bg-white text-black shadow-lg shadow-black/30">Voir</button>
+                <a href="#devis" class="text-xs font-medium underline underline-offset-4">Commander ceci</a>
+              </div>
+            </div>
+          </article>
+          <article class="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur">
+            <div class="aspect-video bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.10),transparent_60%)]"></div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 text-[11px] text-white/60">
+                <span class="rounded-full border border-white/15 bg-white/5 px-2 py-0.5">Film</span>
+                <span class="opacity-60">•</span>
+                <span class="opacity-60">film1</span>
+              </div>
+              <h3 class="mt-2 text-sm font-medium">Film court – Marque</h3>
+            </div>
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center gap-3">
+                <button class="rounded-xl px-4 py-2 text-sm font-medium bg-white text-black shadow-lg shadow-black/30">Voir</button>
+                <a href="#devis" class="text-xs font-medium underline underline-offset-4">Commander ceci</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-20 border-t border-white/10 bg-white/0">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Services</h2>
+        <p class="mt-2 text-white/60 max-w-2xl">Des formats sobres, modernes et adaptés aux plateformes. Nous livrons clé en main.</p>
+        <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div class="relative rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
+            <div class="absolute -top-4 -right-4 h-16 w-16 rounded-2xl bg-white/0 border border-white/10 backdrop-blur pointer-events-auto"></div>
+            <h3 class="text-lg font-medium">Vidéos &amp; Réels</h3>
+            <p class="mt-2 text-sm text-white/70">Captation, montage, étalonnage, sous-titres. Optimisés pour Instagram, TikTok, YouTube.</p>
+          </div>
+          <div class="relative rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
+            <div class="absolute -top-4 -right-4 h-16 w-16 rounded-2xl bg-white/0 border border-white/10 backdrop-blur pointer-events-auto"></div>
+            <h3 class="text-lg font-medium">Films courts de marque</h3>
+            <p class="mt-2 text-sm text-white/70">Narration épurée, plans précis, habillage sonore. Idéal lancement/événement.</p>
+          </div>
+          <div class="relative rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
+            <div class="absolute -top-4 -right-4 h-16 w-16 rounded-2xl bg-white/0 border border-white/10 backdrop-blur pointer-events-auto"></div>
+            <h3 class="text-lg font-medium">Photographie</h3>
+            <p class="mt-2 text-sm text-white/70">Portrait, produit, reportage. Direction artistique et retouche soignée.</p>
+          </div>
+          <div class="relative rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
+            <div class="absolute -top-4 -right-4 h-16 w-16 rounded-2xl bg-white/0 border border-white/10 backdrop-blur pointer-events-auto"></div>
+            <h3 class="text-lg font-medium">Illustration &amp; Motion</h3>
+            <p class="mt-2 text-sm text-white/70">Illustrations vectorielles, typographie animée, habillages.</p>
+          </div>
+          <div class="relative rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
+            <div class="absolute -top-4 -right-4 h-16 w-16 rounded-2xl bg-white/0 border border-white/10 backdrop-blur pointer-events-auto"></div>
+            <h3 class="text-lg font-medium">Storytelling</h3>
+            <p class="mt-2 text-sm text-white/70">Scripts, voix-off, lignes éditoriales et hooks qui convertissent.</p>
+          </div>
+          <div class="relative rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
+            <div class="absolute -top-4 -right-4 h-16 w-16 rounded-2xl bg-white/0 border border-white/10 backdrop-blur pointer-events-auto"></div>
+            <h3 class="text-lg font-medium">Pack “Asso”</h3>
+            <p class="mt-2 text-sm text-white/70">Formats accessibles et efficaces pour sensibiliser, recruter, lever des fonds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="py-20 border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Notre process simple</h2>
+        <div class="mt-10 grid gap-6 md:grid-cols-4">
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <div class="text-xs text-white/50">01</div>
+            <h3 class="mt-2 font-medium">Brief express</h3>
+            <p class="mt-1 text-sm text-white/70">Objectifs, cible, message. 15 minutes.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <div class="text-xs text-white/50">02</div>
+            <h3 class="mt-2 font-medium">Proposition</h3>
+            <p class="mt-1 text-sm text-white/70">Devis clair + planning en 24h.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <div class="text-xs text-white/50">03</div>
+            <h3 class="mt-2 font-medium">Production</h3>
+            <p class="mt-1 text-sm text-white/70">Tournage / création / montage – échanges rapides.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <div class="text-xs text-white/50">04</div>
+            <h3 class="mt-2 font-medium">Livraison</h3>
+            <p class="mt-1 text-sm text-white/70">Fichiers optimisés + déclinaisons multi-plateformes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offres" class="py-20 border-t border-white/10 bg-white/0">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Offres &amp; tarifs</h2>
+            <p class="mt-2 text-white/60">Transparents et adaptables. Tarifs HT – remises associations.</p>
+          </div>
+          <div class="text-xs text-white/60 hidden sm:block">-10% pour les associations éligibles</div>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <div class="relative rounded-3xl border p-6 backdrop-blur bg-white/5 border-white/10 text-white">
+            <div class="absolute -top-3 left-6 px-2 py-1 text-[10px] rounded-full border bg-white/5 border-white/10 text-white/70">Rapide</div>
+            <h3 class="text-lg font-semibold text-white">Découverte</h3>
+            <div class="mt-2 text-2xl font-semibold text-white">À partir de 390€</div>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex items-start gap-2 text-white/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>1 format au choix (réel / photo / illu)</li>
+              <li class="flex items-start gap-2 text-white/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>1 aller-retour de retouches</li>
+              <li class="flex items-start gap-2 text-white/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Livraison sous 3 à 5 jours</li>
+            </ul>
+            <div class="mt-6">
+              <a href="#devis" class="inline-flex items-center justify-center rounded-2xl px-4 py-2 text-sm font-medium border border-white/30 hover:bg-white/10">Commander</a>
+            </div>
+          </div>
+          <div class="relative rounded-3xl border p-6 backdrop-blur bg-white text-black border-white shadow-2xl shadow-white/10">
+            <div class="absolute -top-3 left-6 px-2 py-1 text-[10px] rounded-full border bg-black/5 border-black/10 text-black/80">Le plus choisi</div>
+            <h3 class="text-lg font-semibold text-black">Pro</h3>
+            <div class="mt-2 text-2xl font-semibold text-black">À partir de 1 200€</div>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex items-start gap-2 text-black/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-black/60"></span>Concept &amp; script inclus</li>
+              <li class="flex items-start gap-2 text-black/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-black/60"></span>Tournage demi-journée</li>
+              <li class="flex items-start gap-2 text-black/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-black/60"></span>3 déclinaisons (9:16, 1:1, 16:9)</li>
+            </ul>
+            <div class="mt-6">
+              <a href="#devis" class="inline-flex items-center justify-center rounded-2xl px-4 py-2 text-sm font-medium border border-black bg-black text-white hover:bg-black/90">Commander</a>
+            </div>
+          </div>
+          <div class="relative rounded-3xl border p-6 backdrop-blur bg-white/5 border-white/10 text-white">
+            <div class="absolute -top-3 left-6 px-2 py-1 text-[10px] rounded-full border bg-white/5 border-white/10 text-white/70">Sur-mesure</div>
+            <h3 class="text-lg font-semibold text-white">Impact</h3>
+            <div class="mt-2 text-2xl font-semibold text-white">Sur devis</div>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex items-start gap-2 text-white/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Film court / campagne multi-formats</li>
+              <li class="flex items-start gap-2 text-white/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Direction artistique complète</li>
+              <li class="flex items-start gap-2 text-white/80"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Sous-titres + habillages animés</li>
+            </ul>
+            <div class="mt-6">
+              <a href="#devis" class="inline-flex items-center justify-center rounded-2xl px-4 py-2 text-sm font-medium border border-white/30 hover:bg-white/10">Commander</a>
+            </div>
+          </div>
+        </div>
+        <p class="mt-4 text-xs text-white/60">Options : voix-off, comédien·ne, studio, déplacement hors zone, livrables supplémentaires.</p>
+      </div>
+    </section>
+
+    <section class="py-20 border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Pourquoi nous ?</h2>
+        <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <h3 class="font-medium">Sobriété qui performe</h3>
+            <p class="mt-2 text-sm text-white/70">Esthétique moderne, messages clairs. Pas d’esbroufe, de l’efficacité.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <h3 class="font-medium">Orienté conversions</h3>
+            <p class="mt-2 text-sm text-white/70">Hooks, CTA, formats courts : tout est pensé pour l’action.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <h3 class="font-medium">Agilité</h3>
+            <p class="mt-2 text-sm text-white/70">Devis en 24h, itérations rapides, livraisons ponctuelles.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+            <h3 class="font-medium">Adapté pros &amp; assos</h3>
+            <p class="mt-2 text-sm text-white/70">Packs dédiés, remises, respect des contraintes budgétaires.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-20 border-t border-white/10 bg-white/0">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Questions fréquentes</h2>
+        <div class="mt-6 space-y-4">
+          <details class="group rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
+            <summary class="cursor-pointer list-none font-medium">
+              <span class="inline-block transition group-open:opacity-70">Quels délais ?</span>
+            </summary>
+            <p class="mt-2 text-sm text-white/70">Selon le format : 3 à 5 jours ouvrés (Découverte), 7 à 14 jours (Pro), sur-mesure pour Impact.</p>
+          </details>
+          <details class="group rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
+            <summary class="cursor-pointer list-none font-medium">
+              <span class="inline-block transition group-open:opacity-70">Proposez-vous des remises pour les associations ?</span>
+            </summary>
+            <p class="mt-2 text-sm text-white/70">Oui, -10% pour les associations éligibles. Contactez-nous pour vérifier votre éligibilité.</p>
+          </details>
+          <details class="group rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
+            <summary class="cursor-pointer list-none font-medium">
+              <span class="inline-block transition group-open:opacity-70">Et si je ne valide pas la première version ?</span>
+            </summary>
+            <p class="mt-2 text-sm text-white/70">Un aller-retour de retouches est inclus dans chaque offre. Des retouches supplémentaires sont possibles.</p>
+          </details>
+          <details class="group rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
+            <summary class="cursor-pointer list-none font-medium">
+              <span class="inline-block transition group-open:opacity-70">Avez-vous des droits musicaux ?</span>
+            </summary>
+            <p class="mt-2 text-sm text-white/70">Nous proposons des licences musicales adaptées à votre usage et vos plateformes.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="devis" class="py-20 border-t border-white/10">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8 backdrop-blur-xl">
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Devis express</h2>
+          <p class="mt-2 text-white/70">Dites-nous l’essentiel, on revient vers vous sous 24h.</p>
+          <form class="mt-6 grid grid-cols-1 gap-4">
+            <div class="grid gap-2">
+              <label class="text-xs text-white/60">Nom / Organisation</label>
+              <input class="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm outline-none placeholder:text-white/30" placeholder="Ex. Assoc. Sportive de Versailles" />
+            </div>
+            <div class="grid gap-2">
+              <label class="text-xs text-white/60">Email</label>
+              <input type="email" class="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm outline-none placeholder:text-white/30" placeholder="vous@exemple.fr" />
+            </div>
+            <div class="grid gap-2">
+              <label class="text-xs text-white/60">Besoin</label>
+              <select class="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm outline-none">
+                <option>Vidéo / Réel</option>
+                <option>Film court</option>
+                <option>Photographie</option>
+                <option>Illustration / Motion</option>
+                <option>Storytelling</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="grid gap-2">
+              <label class="text-xs text-white/60">Brief (rapide)</label>
+              <textarea rows="4" class="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm outline-none placeholder:text-white/30" placeholder="Objectif, public, deadline, livrables…"></textarea>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <button type="button" class="rounded-2xl px-4 py-2 text-sm font-medium bg-white text-black hover:bg-white/90">Envoyer la demande</button>
+              <div class="text-xs text-white/60">ou écrivez-nous : <a href="mailto:contact@leptitstudio.fr" class="underline">contact@leptitstudio.fr</a></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 text-sm text-white/50">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+          <div class="space-y-1">
+            <div class="font-medium text-white">Le P’tit Studio</div>
+            <div class="text-xs">Création vidéo, photo, illustration &amp; storytelling</div>
+          </div>
+          <div class="flex gap-6 text-xs">
+            <a href="#services" class="hover:text-white">Services</a>
+            <a href="#offres" class="hover:text-white">Tarifs</a>
+            <a href="#devis" class="hover:text-white">Commander</a>
+          </div>
+        </div>
+        <div class="mt-8 text-[11px] text-white/40">© <span id="current-year"></span> Le P’tit Studio. Tous droits réservés.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearPlaceholder = document.getElementById('current-year');
+      if (yearPlaceholder) {
+        yearPlaceholder.textContent = new Date().getFullYear();
+      }
+    });
+  </script>
+</body>
+</html>
